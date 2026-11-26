@@ -10,7 +10,7 @@ last_name: Martin
 superuser: false
 
 # Role/position
-role: Research Fellow
+role: Senior Research Fellow
 
 # Organizations/Affiliations
 organizations:
