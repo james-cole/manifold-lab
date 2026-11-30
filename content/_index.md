@@ -54,7 +54,7 @@ sections:
       text: |
         As of November 2026, there are no vacancies in the lab. Due to the increasing volume of enquiries, we may be unable to respond individually to speculative applications regarding PhD or internship opportunities.
 
-        For potential PhD students, applications are usually handled centrally, not via individual academic staff at UCL. We recommend exploring UCL's Centres for Doctoral Training (CDTs) or Doctoral Training Programs (DTPs). More information [here](https://www.ucl.ac.uk/study/prospective-students/graduate/funded-research-opportunities). If we do obtain direct funding for a PhD studentship, this would typically be advertised on www.findaphd.com and via social media; we do not accept self-funded students.
+        For potential PhD students, applications are usually handled centrally by UCL, not via individual academic staff. We recommend exploring UCL's Centres for Doctoral Training (CDTs) or Doctoral Training Programs (DTPs). More information [here](https://www.ucl.ac.uk/study/prospective-students/graduate/funded-research-opportunities). If we do obtain direct funding for a PhD studentship, this would typically be advertised on www.findaphd.com and via social media; we do not accept self-funded students.
 
         For Research Fellow roles and similar post-doctoral positions, we would advertise on the [UCL recruitment page](https://www.ucl.ac.uk/work-at-ucl/search-ucl-jobs) and on www.jobs.ac.uk.
 
