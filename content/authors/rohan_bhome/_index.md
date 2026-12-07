@@ -10,7 +10,7 @@ last_name: Bhome
 superuser: false
 
 # Role/position
-role: PhD Student
+role: PhD graduate
 
 # Organizations/Affiliations
 organizations:
