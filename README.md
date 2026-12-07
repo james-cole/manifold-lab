@@ -2,9 +2,9 @@
 
 # Website for the UCL MANIFOLD Lab
 
-### https://manifold-lab.netlify.app/
-OR
 ### https://manifold.cs.ucl.ac.uk
+or
+### https://manifold-lab.netlify.app/
 
 #### Website based on the [Wowchemy](https://wowchemy.com/) Academic Template for [Hugo](https://github.com/gohugoio/hugo)
 
