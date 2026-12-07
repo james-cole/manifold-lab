@@ -10,7 +10,7 @@ last_name: Townend
 superuser: false
 
 # Role/position
-role: PhD Student
+role: Alumni
 
 # Organizations/Affiliations
 organizations:
