@@ -41,6 +41,7 @@ sections:
           - PhD Students
           - Alumni
           - Visitors
+          - In memory
       sort_by: Params.last_name
       sort_ascending: true
     design:
