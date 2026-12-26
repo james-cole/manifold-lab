@@ -77,7 +77,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Researchers
+- In memory
 ---
 
-Apoorva joined UCL as a Research Fellow in February 2026.
+Apoorva joined UCL as a Research Fellow in February 2026 and died suddenly in November 2026 at the age of 35. She will be greatly missed.
